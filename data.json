@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T22:05+00:00",
+  "updated": "2026-11-30T09:41+00:00",
   "zone": "RED",
   "step": 0,
   "peak_step": 0,
@@ -12,7 +12,7 @@
   "guard5_krw": 47446282,
   "deep_g4": true,
   "deep_g5": true,
-  "sideways_ratio": 1.883,
+  "sideways_ratio": 1.886,
   "sideways_months": 3,
   "days_since_peak": 113,
   "holdings": {
@@ -56,6 +56,6 @@
     }
   ],
   "missing": [],
-  "vol_pct": 80.7,
+  "vol_pct": 84.0,
   "vol_breakeven_pct": 58
 }
