@@ -1,6 +1,6 @@
 {
   "start_value": 132603921,
-  "run_count": 733,
+  "run_count": 734,
   "peak": 142953943.61339343,
   "peak_run": 1,
   "last_step": 0,
@@ -16,7 +16,7 @@
     "sandisk": 0
   },
   "peak_date": "2026-06-25",
-  "runs_since_peak": 725,
+  "runs_since_peak": 726,
   "peak_krw": 158154272.18189323,
   "peak_step": 0,
   "underlying_peaks": {
@@ -30,9 +30,9 @@
     "sandisk"
   ],
   "lastpx_hynix_lev": 3440.0,
-  "lastpx_muu": 13.489999771118164,
-  "lastpx_snxx": 14.84000015258789,
-  "lastpx_sndu": 2.759999990463257,
+  "lastpx_muu": 13.49,
+  "lastpx_snxx": 14.84,
+  "lastpx_sndu": 2.76,
   "deep_g4": true,
   "deep_g5": true,
   "split_warn": "SNXX x7.82"
