@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T02:33+00:00",
+  "updated": "2026-12-30T11:42+00:00",
   "zone": "RED",
   "step": 0,
   "peak_step": 0,
@@ -14,7 +14,7 @@
   "deep_g5": true,
   "sideways_ratio": 2.0,
   "sideways_months": 3,
-  "days_since_peak": 123,
+  "days_since_peak": 124,
   "holdings": {
     "muu": {
       "label": "MUU",
@@ -56,6 +56,6 @@
     }
   ],
   "missing": [],
-  "vol_pct": 83.6,
+  "vol_pct": 83.5,
   "vol_breakeven_pct": 58
 }
